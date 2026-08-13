@@ -206,16 +206,23 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
-# Scraper output (keep .gitkeep)
-data/*.json
-data/*.csv
+# Scraper output — everything under these two trees, with no exceptions.
+#
+# Both were previously ignored one level deep only ("data/*.json", "pages/*.html"), while
+# the real output lives at data/{scope}/ and pages/{command}/{scope}/. The result was
+# 73 MB staged for commit — 47 scraped playlist pages, an 8 MB posts.json, a 5 MB
+# posts.csv — against a working tree holding 7.2 GB of cached pages. Ignore the trees
+# wholesale and keep only their .gitkeep markers; every file in them is re-derivable, and
+# subscriber data in particular is personal data on real people.
+data/
+pages/
+!data/.gitkeep
+!pages/.gitkeep
 
-# Intermediate page cache
-pages/*.html
-pages/cache.json
+# Throwaway probe output (scripts/probe_playlists_section.py)
+scripts/probe_out/
 
-# Misc 
+# Misc
 .idea
 .claude
-.data/subscribers*
-.pages/subscribers
+.DS_Store

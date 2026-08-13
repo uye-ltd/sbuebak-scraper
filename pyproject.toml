@@ -7,10 +7,23 @@ dependencies = [
     "selenium==4.41.0",
     "beautifulsoup4==4.14.3",
     "lxml==6.0.2",
+    "httpx==0.28.1",
 ]
 
 [project.scripts]
-scraper = "main:main"
+# Inside the package, not at the repo root: the wheel ships `packages = ["src"]` only, so a
+# root-level `main` module was missing from every built wheel and the installed `scraper`
+# command could not import it. It worked in this checkout purely because the editable install
+# puts the project root on sys.path.
+scraper = "src.main:main"
+
+# Installed by `uv sync`. Without these the documented `uv run ruff check src/ tests/`
+# fails to spawn, and there is nothing to run the tests with.
+[dependency-groups]
+dev = [
+    "ruff==0.14.4",
+    "pytest==8.4.2",
+]
 
 [build-system]
 requires = ["hatchling"]
@@ -19,8 +32,12 @@ build-backend = "hatchling.build"
 [tool.hatch.build.targets.wheel]
 packages = ["src"]
 
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
 [tool.ruff]
-line-length = 100
+line-length = 120
 target-version = "py313"
 src = ["src"]
 

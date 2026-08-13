@@ -1,0 +1,370 @@
+{
+  "items": [
+    {
+      "inner_type": "wall_wallpost",
+      "ads_easy_promote": {
+        "type": 1,
+        "text": "",
+        "label_text": "Ждём команды, чтобы начать продвижение",
+        "button_text": "Продвигать",
+        "is_ad_not_easy": false
+      },
+      "can_delete": 1,
+      "can_pin": 1,
+      "donut": {
+        "is_donut": false
+      },
+      "comments": {
+        "can_post": 1,
+        "can_close": 1,
+        "can_view": 1,
+        "count": 5,
+        "groups_can_post": true
+      },
+      "marked_as_ads": 0,
+      "compact_attachments_before_cut": 0,
+      "hash": "bR2FhiZ58LCuoDFcYNLq-rNfzDU",
+      "type": "post",
+      "post_author_data": {
+        "author": 79176324
+      },
+      "carousel_offset": 0,
+      "attachments": [
+        {
+          "type": "photo",
+          "photo": {
+            "album_id": -7,
+            "date": 1497503763,
+            "id": 456239523,
+            "owner_id": -109302706,
+            "access_key": "7a272fc158380af4c8",
+            "post_id": 1523,
+            "sizes": [
+              {
+                "height": 72,
+                "type": "s",
+                "width": 72,
+                "url": "https://sun9-83.vkuserphoto.ru/s/v1/ig1/306P-g69WONtwlsGqMO9CgZoFLqPncVZ1Zk7cpIZwar6Mee_PP2z2BsdOQd1vBp4D8YTV2y2.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2160x2160&from=bu&u=hY4YhBvo3bBv_4VGFoJqWe3WL635sCBiKoRXgbu7QYk&cs=72x0"
+              },
+              {
+                "height": 160,
+                "type": "m",
+                "width": 160,
+                "url": "https://sun9-83.vkuserphoto.ru/s/v1/ig1/306P-g69WONtwlsGqMO9CgZoFLqPncVZ1Zk7cpIZwar6Mee_PP2z2BsdOQd1vBp4D8YTV2y2.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2160x2160&from=bu&u=hY4YhBvo3bBv_4VGFoJqWe3WL635sCBiKoRXgbu7QYk&cs=160x0"
+              },
+              {
+                "height": 640,
+                "type": "x",
+                "width": 640,
+                "url": "https://sun9-83.vkuserphoto.ru/s/v1/ig1/306P-g69WONtwlsGqMO9CgZoFLqPncVZ1Zk7cpIZwar6Mee_PP2z2BsdOQd1vBp4D8YTV2y2.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2160x2160&from=bu&u=hY4YhBvo3bBv_4VGFoJqWe3WL635sCBiKoRXgbu7QYk&cs=640x0"
+              },
+              {
+                "height": 1080,
+                "type": "y",
+                "width": 1080,
+                "url": "https://sun9-83.vkuserphoto.ru/s/v1/ig1/306P-g69WONtwlsGqMO9CgZoFLqPncVZ1Zk7cpIZwar6Mee_PP2z2BsdOQd1vBp4D8YTV2y2.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2160x2160&from=bu&u=hY4YhBvo3bBv_4VGFoJqWe3WL635sCBiKoRXgbu7QYk&cs=1080x0"
+              },
+              {
+                "height": 1280,
+                "type": "z",
+                "width": 1280,
+                "url": "https://sun9-83.vkuserphoto.ru/s/v1/ig1/306P-g69WONtwlsGqMO9CgZoFLqPncVZ1Zk7cpIZwar6Mee_PP2z2BsdOQd1vBp4D8YTV2y2.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2160x2160&from=bu&u=hY4YhBvo3bBv_4VGFoJqWe3WL635sCBiKoRXgbu7QYk&cs=1280x0"
+              },
+              {
+                "height": 2160,
+                "type": "w",
+                "width": 2160,
+                "url": "https://sun9-83.vkuserphoto.ru/s/v1/ig1/306P-g69WONtwlsGqMO9CgZoFLqPncVZ1Zk7cpIZwar6Mee_PP2z2BsdOQd1vBp4D8YTV2y2.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2160x2160&from=bu&u=hY4YhBvo3bBv_4VGFoJqWe3WL635sCBiKoRXgbu7QYk&cs=2160x0"
+              },
+              {
+                "height": 108,
+                "type": "o",
+                "width": 108,
+                "url": "https://sun9-83.vkuserphoto.ru/s/v1/ig1/306P-g69WONtwlsGqMO9CgZoFLqPncVZ1Zk7cpIZwar6Mee_PP2z2BsdOQd1vBp4D8YTV2y2.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2160x2160&from=bu&u=hY4YhBvo3bBv_4VGFoJqWe3WL635sCBiKoRXgbu7QYk&cs=108x0"
+              },
+              {
+                "height": 240,
+                "type": "p",
+                "width": 240,
+                "url": "https://sun9-83.vkuserphoto.ru/s/v1/ig1/306P-g69WONtwlsGqMO9CgZoFLqPncVZ1Zk7cpIZwar6Mee_PP2z2BsdOQd1vBp4D8YTV2y2.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2160x2160&from=bu&u=hY4YhBvo3bBv_4VGFoJqWe3WL635sCBiKoRXgbu7QYk&cs=240x0"
+              },
+              {
+                "height": 360,
+                "type": "q",
+                "width": 360,
+                "url": "https://sun9-83.vkuserphoto.ru/s/v1/ig1/306P-g69WONtwlsGqMO9CgZoFLqPncVZ1Zk7cpIZwar6Mee_PP2z2BsdOQd1vBp4D8YTV2y2.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2160x2160&from=bu&u=hY4YhBvo3bBv_4VGFoJqWe3WL635sCBiKoRXgbu7QYk&cs=360x0"
+              },
+              {
+                "height": 540,
+                "type": "r",
+                "width": 540,
+                "url": "https://sun9-83.vkuserphoto.ru/s/v1/ig1/306P-g69WONtwlsGqMO9CgZoFLqPncVZ1Zk7cpIZwar6Mee_PP2z2BsdOQd1vBp4D8YTV2y2.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2160x2160&from=bu&u=hY4YhBvo3bBv_4VGFoJqWe3WL635sCBiKoRXgbu7QYk&cs=540x0"
+              },
+              {
+                "height": 2160,
+                "type": "base",
+                "width": 2160,
+                "url": "https://sun9-83.vkuserphoto.ru/s/v1/ig1/306P-g69WONtwlsGqMO9CgZoFLqPncVZ1Zk7cpIZwar6Mee_PP2z2BsdOQd1vBp4D8YTV2y2.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2160x2160&from=bu&u=hY4YhBvo3bBv_4VGFoJqWe3WL635sCBiKoRXgbu7QYk"
+              }
+            ],
+            "text": "",
+            "user_id": 100,
+            "web_view_token": "040d87be8aba7e2c13",
+            "has_tags": false,
+            "orig_photo": {
+              "height": 2160,
+              "type": "base",
+              "url": "https://sun9-83.vkuserphoto.ru/s/v1/ig1/306P-g69WONtwlsGqMO9CgZoFLqPncVZ1Zk7cpIZwar6Mee_PP2z2BsdOQd1vBp4D8YTV2y2.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2160x2160&from=bu&u=hY4YhBvo3bBv_4VGFoJqWe3WL635sCBiKoRXgbu7QYk",
+              "width": 2160
+            }
+          },
+          "style": "full"
+        },
+        {
+          "type": "audio_playlist",
+          "audio_playlist": {
+            "id": 85332621,
+            "owner_id": -109302706,
+            "type": "ugc",
+            "title": "Richard Dawson - Peasant",
+            "description": "Weird World, 2017",
+            "count": 11,
+            "followers": 7,
+            "plays": 268,
+            "create_time": 1497224115,
+            "update_time": 1497224115,
+            "genres": [],
+            "is_following": false,
+            "audios": [
+              {
+                "artist": "Richard Dawson",
+                "id": 456245031,
+                "owner_id": -109302706,
+                "title": "Herald",
+                "duration": 137,
+                "access_key": "4b22fb966135647ecb",
+                "ads": {
+                  "content_id": "-109302706_456245031",
+                  "duration": "137",
+                  "account_age_type": "3",
+                  "puid22": "11"
+                },
+                "is_explicit": false,
+                "is_focus_track": false,
+                "is_licensed": true,
+                "track_code": "2ba6e078M0uet2CR2UEXMcz95RPCtcNtt36jJjnl0ovzSMVVG9qSjTIIB-i1KGRFzee9TJbpljTrLPfevi0sRz-FDJgrfcKFN9oB6LUo",
+                "url": "https://psv4.vkuseraudio.ru/s/v1/a2/187ID24F9m1etLvRc2zWGHFwQSEZwLkwRV0Yn4XUX2nHnE8niFLeYMqXHCM7KYws7toNgi310t04rOW-TsV3sblL9xvMftcpI4sshUgfCWFg50sx3Tzf5WASKTCSZOpacZUBAbSaYlARFyvU5QQqyY5xJ0JHW3QOXA/index.m3u8?siren=1",
+                "date": 1497223537,
+                "genre_id": 18,
+                "main_color": "#32E2C8",
+                "thumb": {
+                  "width": 750,
+                  "height": 750,
+                  "id": "457239151",
+                  "photo_34": "https://sun1-24.vkuserphoto.ru/impg/a14tnqjbgW5oG43dn7ktccQJLKLE1MAovnxOPg/PrmC_td_vtk.jpg?size=34x34&quality=95&sign=467ddefc56ed145ba1e1e7e607be1691&c_uniq_tag=oAbU2Z-Qi-AEPBUNbxzXs_2AOKlMxgMMd6lo1DlctUg&type=audio",
+                  "photo_68": "https://sun1-24.vkuserphoto.ru/impg/a14tnqjbgW5oG43dn7ktccQJLKLE1MAovnxOPg/PrmC_td_vtk.jpg?size=68x68&quality=95&sign=af138a0fbe10cd7c042451bd9f767e19&c_uniq_tag=OHW2axqi3LrUR9C7zRARsxD2_GP7KZdDHE0zhPGoXow&type=audio",
+                  "photo_135": "https://sun1-24.vkuserphoto.ru/impg/a14tnqjbgW5oG43dn7ktccQJLKLE1MAovnxOPg/PrmC_td_vtk.jpg?size=135x135&quality=95&sign=cb8f67818fa09814f8dd74cca9feb39b&c_uniq_tag=QXQfjjnSX5Y2KGJ16nTC2sskH-Jl4gwBvQLrpwyu84M&type=audio",
+                  "photo_270": "https://sun1-24.vkuserphoto.ru/impg/a14tnqjbgW5oG43dn7ktccQJLKLE1MAovnxOPg/PrmC_td_vtk.jpg?size=270x270&quality=95&sign=f74614db8cf491dc23914348a48b212c&c_uniq_tag=81AXKtsm3a5zk_9viA_1tC16PdLBvi-HeclTRBFr2Qk&type=audio",
+                  "photo_300": "https://sun1-24.vkuserphoto.ru/impg/a14tnqjbgW5oG43dn7ktccQJLKLE1MAovnxOPg/PrmC_td_vtk.jpg?size=300x300&quality=95&sign=e11f01282ec7cd3c41ac5bc05b963da0&c_uniq_tag=xN3xhI9sQWu3LwMIQoTjpHrIqSkFhXG9H0-Gro44nQo&type=audio",
+                  "photo_600": "https://sun1-24.vkuserphoto.ru/impg/a14tnqjbgW5oG43dn7ktccQJLKLE1MAovnxOPg/PrmC_td_vtk.jpg?size=600x600&quality=95&sign=e4b7b344dfe2227a719d68a3aba16f8c&c_uniq_tag=RnVKRv5-5m3M3jiW-YmIWWYX_WTKX-Ud5qqfljaOp8Q&type=audio",
+                  "photo_1200": "https://sun1-24.vkuserphoto.ru/impg/a14tnqjbgW5oG43dn7ktccQJLKLE1MAovnxOPg/PrmC_td_vtk.jpg?size=750x750&quality=95&sign=a1b45d539ed208444532e8a0a7a3417e&c_uniq_tag=RMj3ilxTc6Sd4SQniWpUgDSBkPSruzZQTkWy5nHjVvk&type=audio"
+                }
+              },
+              {
+                "artist": "Richard Dawson",
+                "id": 456245030,
+                "owner_id": -109302706,
+                "title": "Ogre",
+                "duration": 416,
+                "access_key": "920e9689b18b023833",
+                "ads": {
+                  "content_id": "-109302706_456245030",
+                  "duration": "416",
+                  "account_age_type": "3",
+                  "puid22": "11"
+                },
+                "is_explicit": false,
+                "is_focus_track": false,
+                "is_licensed": true,
+                "track_code": "802688ce-acndavivpI7--_88Q4194gRoGTzeGEjRmxMvAhx3o5YYYvKzJvS-0iP7eapUWGr3Uj8NqeA5uu4oIBxwbzuKAhpjhjKm9L7",
+                "url": "https://psv4.vkuseraudio.ru/s/v1/a2/gUPwV6OEFjHsUgvqktvcFZ5sva06XWSs-hzjHnVJ66lUol5eG62idyH738_NsmUL9KTMxcGIuhX8a1i9cd87WbQpXYVNjYJdY9yfLo_rcF9PtJW_ntJm6H7E3oqUzGeZeDasrVkgwCheweTalDOdZdjSC7tP3Jc-bQ/index.m3u8?siren=1",
+                "date": 1497223531,
+                "genre_id": 18,
+                "main_color": "#B5FE59",
+                "thumb": {
+                  "width": 750,
+                  "height": 750,
+                  "id": "457239154",
+                  "photo_34": "https://sun1-47.vkuserphoto.ru/impg/5_xwM6gODEUtrNUGlkGF4RlmHu8O6xLQzlXFbw/0w5_ivYfGMg.jpg?size=34x34&quality=95&sign=4121cf0918d801bdd95566fa53f93609&c_uniq_tag=DlV2Nxi0_CbFZNnb6CxZShS-FhnEu8Ia9GcSSBg4uqw&type=audio",
+                  "photo_68": "https://sun1-47.vkuserphoto.ru/impg/5_xwM6gODEUtrNUGlkGF4RlmHu8O6xLQzlXFbw/0w5_ivYfGMg.jpg?size=68x68&quality=95&sign=c0fe9d03ec6318c7ca4005079f1f6636&c_uniq_tag=SkZnXAEsj8ReDOYiIQbzwU3j4bFNtXp5bsIsY7VAV90&type=audio",
+                  "photo_135": "https://sun1-47.vkuserphoto.ru/impg/5_xwM6gODEUtrNUGlkGF4RlmHu8O6xLQzlXFbw/0w5_ivYfGMg.jpg?size=135x135&quality=95&sign=3b31e9ede8a9112bc50bbf970ad8b655&c_uniq_tag=jDuLN8eOVQq5dCIjctYR1ERf3g8SJ0RFaqZeOwBxzwo&type=audio",
+                  "photo_270": "https://sun1-47.vkuserphoto.ru/impg/5_xwM6gODEUtrNUGlkGF4RlmHu8O6xLQzlXFbw/0w5_ivYfGMg.jpg?size=270x270&quality=95&sign=7bcdea686dfb82486863503fa5fd09c6&c_uniq_tag=6lIuP11rUQ-CRomd7Q0XENROYdolUpPcKwyYLTOv1WI&type=audio",
+                  "photo_300": "https://sun1-47.vkuserphoto.ru/impg/5_xwM6gODEUtrNUGlkGF4RlmHu8O6xLQzlXFbw/0w5_ivYfGMg.jpg?size=300x300&quality=95&sign=90d2b32a26598ce30268e04dc3c8df62&c_uniq_tag=UGX4CwSAY5U4L0ahfSb3R4o3Q6JnrSvbtzxITAspI18&type=audio",
+                  "photo_600": "https://sun1-47.vkuserphoto.ru/impg/5_xwM6gODEUtrNUGlkGF4RlmHu8O6xLQzlXFbw/0w5_ivYfGMg.jpg?size=600x600&quality=95&sign=4e33894aa8ded5d6971d68269b0f90e4&c_uniq_tag=FPQxMjmZPiDefXZH_f0CrxMsrlVz2kaKByV6aI6HGdU&type=audio",
+                  "photo_1200": "https://sun1-47.vkuserphoto.ru/impg/5_xwM6gODEUtrNUGlkGF4RlmHu8O6xLQzlXFbw/0w5_ivYfGMg.jpg?size=750x750&quality=95&sign=76cd8427c2f8575ffcc99231e941380a&c_uniq_tag=I-MJ9JrlxalX-Vi472nYbRzJ9OQmGAXraechbIaxI3M&type=audio"
+                }
+              },
+              {
+                "artist": "Richard Dawson",
+                "id": 456245029,
+                "owner_id": -109302706,
+                "title": "Soldier",
+                "duration": 291,
+                "access_key": "7f7bbb667f3a4b4796",
+                "ads": {
+                  "content_id": "-109302706_456245029",
+                  "duration": "291",
+                  "account_age_type": "3",
+                  "puid22": "11"
+                },
+                "is_explicit": false,
+                "is_focus_track": false,
+                "is_licensed": true,
+                "track_code": "4e77591alNdMVihUFfWfrXgwGoG8Cs1-aRk5jTLxyotlTmbIK2Y1EeDpTy15nOzZeypC3uhWmCc1S211tTk0R6mDrwUbw2UZ5TtJLXmc",
+                "url": "https://psv4.vkuseraudio.ru/s/v1/a2/363kNMPnO-0fogLc0PNknE8Mlk_ux1lSFGvFTrC97EamfUXmqTtBbHwG2CQ4nqeKiFg6uuEbYSOsQVNOKDMih9Oo0WGt0Ij7NzqbpkRk7LFLnlbMgi7SRLFvF20_d7VoJnCm3y8nGkQbTSbf0Wwh_BcKFVEZVlEFgw/index.m3u8?siren=1",
+                "date": 1497223517,
+                "genre_id": 18,
+                "main_color": "#32E2C8",
+                "thumb": {
+                  "width": 750,
+                  "height": 750,
+                  "id": "457239151",
+                  "photo_34": "https://sun1-24.vkuserphoto.ru/impg/a14tnqjbgW5oG43dn7ktccQJLKLE1MAovnxOPg/PrmC_td_vtk.jpg?size=34x34&quality=95&sign=467ddefc56ed145ba1e1e7e607be1691&c_uniq_tag=oAbU2Z-Qi-AEPBUNbxzXs_2AOKlMxgMMd6lo1DlctUg&type=audio",
+                  "photo_68": "https://sun1-24.vkuserphoto.ru/impg/a14tnqjbgW5oG43dn7ktccQJLKLE1MAovnxOPg/PrmC_td_vtk.jpg?size=68x68&quality=95&sign=af138a0fbe10cd7c042451bd9f767e19&c_uniq_tag=OHW2axqi3LrUR9C7zRARsxD2_GP7KZdDHE0zhPGoXow&type=audio",
+                  "photo_135": "https://sun1-24.vkuserphoto.ru/impg/a14tnqjbgW5oG43dn7ktccQJLKLE1MAovnxOPg/PrmC_td_vtk.jpg?size=135x135&quality=95&sign=cb8f67818fa09814f8dd74cca9feb39b&c_uniq_tag=QXQfjjnSX5Y2KGJ16nTC2sskH-Jl4gwBvQLrpwyu84M&type=audio",
+                  "photo_270": "https://sun1-24.vkuserphoto.ru/impg/a14tnqjbgW5oG43dn7ktccQJLKLE1MAovnxOPg/PrmC_td_vtk.jpg?size=270x270&quality=95&sign=f74614db8cf491dc23914348a48b212c&c_uniq_tag=81AXKtsm3a5zk_9viA_1tC16PdLBvi-HeclTRBFr2Qk&type=audio",
+                  "photo_300": "https://sun1-24.vkuserphoto.ru/impg/a14tnqjbgW5oG43dn7ktccQJLKLE1MAovnxOPg/PrmC_td_vtk.jpg?size=300x300&quality=95&sign=e11f01282ec7cd3c41ac5bc05b963da0&c_uniq_tag=xN3xhI9sQWu3LwMIQoTjpHrIqSkFhXG9H0-Gro44nQo&type=audio",
+                  "photo_600": "https://sun1-24.vkuserphoto.ru/impg/a14tnqjbgW5oG43dn7ktccQJLKLE1MAovnxOPg/PrmC_td_vtk.jpg?size=600x600&quality=95&sign=e4b7b344dfe2227a719d68a3aba16f8c&c_uniq_tag=RnVKRv5-5m3M3jiW-YmIWWYX_WTKX-Ud5qqfljaOp8Q&type=audio",
+                  "photo_1200": "https://sun1-24.vkuserphoto.ru/impg/a14tnqjbgW5oG43dn7ktccQJLKLE1MAovnxOPg/PrmC_td_vtk.jpg?size=750x750&quality=95&sign=a1b45d539ed208444532e8a0a7a3417e&c_uniq_tag=RMj3ilxTc6Sd4SQniWpUgDSBkPSruzZQTkWy5nHjVvk&type=audio"
+                }
+              }
+            ],
+            "photo": {
+              "width": 300,
+              "height": 300,
+              "id": "456239518",
+              "photo_34": "https://sun1-57.vkuserphoto.ru/impg/c637316/v637316324/5c9e1/JUGXxP8KWDo.jpg?size=34x34&quality=96&sign=eccd0fcf841c068af1bcd7197ee5facc&c_uniq_tag=IX_wZjfNQPenVFrZojWtbivOIjHa0ki1X2xBNtqya9I&type=audio",
+              "photo_68": "https://sun1-57.vkuserphoto.ru/impg/c637316/v637316324/5c9e1/JUGXxP8KWDo.jpg?size=68x68&quality=96&sign=827472bb33f3ec11bf1f7fd7f1de8d08&c_uniq_tag=CVbsMIKQ5A5Z79Yq8TZt2OegN7Vb-QG3hrhutAR15Rg&type=audio",
+              "photo_135": "https://sun1-57.vkuserphoto.ru/impg/c637316/v637316324/5c9e1/JUGXxP8KWDo.jpg?size=135x135&quality=96&sign=f52012f3fde710439b60a671577a1ed4&c_uniq_tag=y5VTRxhjmQRnmtOaFN4qQxvm3H7gnudnaZ83ROyTv_8&type=audio",
+              "photo_270": "https://sun1-57.vkuserphoto.ru/impg/c637316/v637316324/5c9e1/JUGXxP8KWDo.jpg?size=270x270&quality=96&sign=6aca4ac9f942bcf74618120da05a7f42&c_uniq_tag=q5Km4uar36YNFxFkqCySm48VXXEENI13c3feu4jUvW4&type=audio",
+              "photo_300": "https://sun1-57.vkuserphoto.ru/impg/c637316/v637316324/5c9e1/JUGXxP8KWDo.jpg?size=300x300&quality=96&sign=2a8f87fd129837f0b9507b7797ff3544&c_uniq_tag=2kAJkGDU7y28vXg4KC0iEJ6R08-34G8kpT3P2tYfBWI&type=audio",
+              "photo_600": "https://sun1-57.vkuserphoto.ru/impg/c637316/v637316324/5c9e1/JUGXxP8KWDo.jpg?size=300x300&quality=96&sign=2a8f87fd129837f0b9507b7797ff3544&c_uniq_tag=2kAJkGDU7y28vXg4KC0iEJ6R08-34G8kpT3P2tYfBWI&type=audio",
+              "photo_1200": "https://sun1-57.vkuserphoto.ru/impg/c637316/v637316324/5c9e1/JUGXxP8KWDo.jpg?size=300x300&quality=96&sign=2a8f87fd129837f0b9507b7797ff3544&c_uniq_tag=2kAJkGDU7y28vXg4KC0iEJ6R08-34G8kpT3P2tYfBWI&type=audio"
+            },
+            "permissions": {
+              "play": true,
+              "share": true,
+              "edit": true,
+              "follow": true,
+              "delete": true,
+              "boom_download": true,
+              "save_as_copy": false
+            },
+            "subtitle_badge": false,
+            "play_button": false,
+            "access_key": "d91674ef93c4205a16",
+            "main_color": "#FCDA01"
+          },
+          "style": "on_media"
+        }
+      ],
+      "attachments_meta": {
+        "primary_mode": "single",
+        "carousel_ratio": 1.0,
+        "ratio": 1.0
+      },
+      "can_view_stats": 1,
+      "date": 1497503763,
+      "from_id": -109302706,
+      "header": {
+        "photo": {
+          "source_id": -109302706
+        },
+        "title": {
+          "source_id": -109302706
+        },
+        "descriptions": []
+      },
+      "id": 1523,
+      "is_favorite": false,
+      "likes": {
+        "can_like": 1,
+        "count": 22,
+        "user_likes": 0,
+        "can_publish": 1,
+        "repost_disabled": false
+      },
+      "reaction_set_id": "reactions",
+      "reactions": {
+        "count": 22,
+        "items": [
+          {
+            "id": 0,
+            "count": 22
+          }
+        ]
+      },
+      "badges": {
+        "type": 11,
+        "id": 1523,
+        "owner_id": -109302706
+      },
+      "owner_id": -109302706,
+      "post_source": {
+        "type": "vk"
+      },
+      "post_type": "post",
+      "reposts": {
+        "count": 3,
+        "wall_count": 3,
+        "mail_count": 0,
+        "user_reposted": 0
+      },
+      "signer_id": 100,
+      "text": "2017-й — время дерзких: Путин, Трамп, Ричард Доусон. Объясню на примере последнего: жесткий экспериментальный музыкант, слушая радио у себя в машине осознал, что хочет записать свой поп-альбом, общественное высказывание, которое могло бы зацепить как можно больше самых разных, в том числе неизощренных, слушателей, — но делает в результате пластинку, которая нарушает чуть ли не все возможные правила и табу жанра, но не становится от этого менее популярной.\n\nПервое нарушение канона: полное перенесение действия в Средневековье — пожалуй, самый бичуемый современной культурой исторический период, популярный прежде всего в гиковских фэнтези-сообществах и развиваемый как серьезное высказывание разве что в \"Игре Престолов\". Но Доусон, до этого автор довольно автобиографических нарративов о современности, не только не боится уйти в раннее Средневековье, так называемые \"Темные Века\", он использует то, как мало достоверно известно об этом времени, в своих целях, умело балансируя между аллюзиями на наше время и найденными историзмами в лексике и контексте, которые заставляют его оживать. Во-вторых, он активно использует полумертвые музыкальные жанры, обращаясь к наследию средневековой музыки и старого английского фолка. Ранее в популярной музыке таким занимались только музыканты в жанрах прог-рока и метала — но время этой музыки давно прошло и сегодня сложно представить себе что-то более замшелое и неактуальное, чем эти направления, де-факто неприкасаемые — но Доусон не стыдится и игры их элементами. В-третьих, Доусон нарушает завет поп-музыки о чистоте и качестве материала, о его типизируемости: его песни намеренно записаны на слегка расстроенных инструментах, где-то сыровато, где-то чересчур сложно и вычурно или слишком эмоционально. И удивительно: как на последнем альбоме Арки, при всей странности здесь находятся одни из самых запоминающихся песен года, застревающих в голове уже после первого прослушивания.\n\nГоворя для общества, Доусон говорит об обществе. Раньше он рассказывал о маленьких провинциальных коммьюнити из своей жизни, теперь же, вроде рассказывая о большом обществе, но так, будто оно легко сводимо к малому. Своим руководством он очевидно выбирает брейгелевский метод описания: через собрание вместе на одном полотне и демонстрацию взаимодействия типичных людей разных классов и профессий, он пытается нарисовать картинку эпохи и найти что-то вечное, что склеивает любое разрозненное коммьюнити. Здесь нет дидактики, Доусон не кричит экскламацию, но задает вопросы об \"болезненном обществе, которое находится не в ладах с собой и склонно перекладывать ответственность за свое состояние и направление развития на других\". И для него не очень важно, задавать эти вопросы о современных капиталистических странах или о римской провинции Бренеция на севере Британии в период где-то между 450-м и 780-м годами: про оба времени у нас не так много достоверной информации — и высказывание относительно каждого из них обладает схожей убедительной силой, каждый должен выбирать сам, что в картинке Доусона релевантно, а что нет.\n\nRichard Dawson\nPeasant, 2017\n(Weird World)\n\n#singer_songwriter #folk #progressive_rock #pop",
+      "views": {
+        "count": 1599
+      },
+      "track_code": "0xabcdefomdfZrMFkF8JJ5BzlVHgMYwpBTNHIio0wDhKLR1j-cgYXyhs52zZTjhjqknjLohh6lLyUuNoZimINIBi-XTyW_hNhz_yJaZ-qG_4IOoy8ymmeLM36C7BSIcyoL2FDMtAZm2q"
+    }
+  ],
+  "profiles": [
+    {
+      "id": 100,
+      "first_name": "Иван",
+      "last_name": "Иванов",
+      "screen_name": "user100",
+      "photo_200": "https://example.invalid/100.jpg"
+    },
+    {
+      "id": 101,
+      "first_name": "Мария",
+      "last_name": "Петрова",
+      "screen_name": "user101",
+      "photo_200": "https://example.invalid/101.jpg"
+    }
+  ],
+  "groups": [
+    {
+      "id": 109302706,
+      "member_status": 1,
+      "can_message": 1,
+      "trust_mark": 0,
+      "has_unseen_stories": false,
+      "is_government_organization": false,
+      "url": "/uyebark",
+      "name": "UYEBAR",
+      "screen_name": "uyebark",
+      "is_closed": 0,
+      "type": "page",
+      "is_admin": 1,
+      "admin_level": 3,
+      "is_member": 1,
+      "is_advertiser": 1,
+      "verified": 0,
+      "photo_100": "https://sun1-19.vkuserphoto.ru/s/v1/ig1/NbY2ZHZjk8B4ye-WgYvfiVjLMdTLWxBnoRZ4OXKojRQxpKEMNy2luszjOFONJ9_bO5bh2JxV.jpg?quality=96&crop=381,360,902,902&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&u=Nw56YZHaVTWMmgYTT-JYhgQTfpqplIZjWIY8sjV3Jmg&cs=100x100",
+      "photo_200": "https://sun1-19.vkuserphoto.ru/s/v1/ig1/NbY2ZHZjk8B4ye-WgYvfiVjLMdTLWxBnoRZ4OXKojRQxpKEMNy2luszjOFONJ9_bO5bh2JxV.jpg?quality=96&crop=381,360,902,902&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&u=Nw56YZHaVTWMmgYTT-JYhgQTfpqplIZjWIY8sjV3Jmg&cs=200x200",
+      "photo_base": "https://sun1-19.vkuserphoto.ru/s/v1/ig1/NbY2ZHZjk8B4ye-WgYvfiVjLMdTLWxBnoRZ4OXKojRQxpKEMNy2luszjOFONJ9_bO5bh2JxV.jpg?quality=96&crop=381,360,902,902&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&u=Nw56YZHaVTWMmgYTT-JYhgQTfpqplIZjWIY8sjV3Jmg"
+    }
+  ]
+}

@@ -1,72 +1,99 @@
 import logging
-import sys
 from argparse import ArgumentParser, Namespace
+from typing import ClassVar
 
-from src.browser import create_driver, wait_for_manual_login
-from src.cli.common import add_common_args, require_wall_json
-from src.config import Config
-from src.output import save_json
-from src.scrapers.posts import collect_all_posts, download_post_pages
+from src.cli.common import (
+    add_common_args,
+    browser_session,
+    config_from_args,
+    run_with_session_retry,
+)
+from src.cli.types import CommandName
+from src.config import ConfigError
+from src.helpers.io import list_pages
+from src.images import download_and_stamp, post_image_refs
+from src.output import POST_CSV_FIELDS, write_csv, write_json
+from src.scrapers.posts import (
+    download_playlist_pages,
+    download_post_pages,
+    extract_post_ids_from_scrolls,
+    parse_posts_from_pages,
+    scroll_wall,
+)
 
 log = logging.getLogger(__name__)
 
 
 class PostsCommand:
-    name = "posts"
-    help = "Fetch full comment trees for each post → data/posts.json"
+    name: ClassVar[CommandName] = "posts"
+    help: ClassVar[str] = "Scrape wall + download post pages + parse comments → data/{slug}/posts.json"
 
     @staticmethod
     def add_args(parser: ArgumentParser) -> None:
-        add_common_args(parser=parser)
-
+        add_common_args(parser)
+        parser.add_argument(
+            "--max-posts",
+            type=int,
+            default=None,
+            metavar="N",
+            help="Stop after N posts",
+        )
         parser.add_argument(
             "--comment-pause",
             type=float,
             default=1.5,
             metavar="SEC",
-            help="Seconds to wait when expanding comment threads (default: %(default)s)",
+            help="Pause when expanding comments (default: %(default)s)",
         )
 
     @staticmethod
     def run(args: Namespace) -> None:
-        config = Config(
-            output_dir=args.output_dir,
-            pages_dir=args.pages_dir,
-            comment_pause_sec=args.comment_pause,
-            gzip_pages=args.gzip,
-        )
+        config = config_from_args(args, max_posts=args.max_posts, comment_pause_sec=args.comment_pause)
 
-        posts = require_wall_json(config).posts
-        if not posts:
-            log.error("No posts in wall.json.")
-            sys.exit(1)
-
-        log.info("Loaded %d posts from wall.json.", len(posts))
-
-        if args.no_scraping:
-            save_json(collect_all_posts(None, posts, config), config.posts_json)
-            log.info("Done → %s", config.posts_json)
-            return
+        if not args.no_scraping:
+            with browser_session(config) as session:
+                # Phase 1: scroll wall, saving snapshots
+                scroll_wall(session.driver, config)
+                # Phase 2: read the post ids back off those snapshots
+                post_ids = extract_post_ids_from_scrolls(config)
+                if not post_ids:
+                    raise ConfigError("No posts collected.")
+                # Phases 3-4: download post pages, then the playlists they attach
+                run_with_session_retry(
+                    session,
+                    lambda d: download_post_pages(d, post_ids, config, limit=config.download_limit),
+                )
+                run_with_session_retry(
+                    session,
+                    lambda d: download_playlist_pages(d, config, limit=config.download_limit),
+                )
 
         if args.no_parsing:
-            driver = create_driver(config)
-            try:
-                wait_for_manual_login(driver, config.login_url)
-                download_post_pages(driver, posts, config)
-            except KeyboardInterrupt:
-                log.warning("Interrupted.")
-            finally:
-                driver.quit()
-            log.info("Download done → %s/", config.posts_dir)
             return
 
-        driver = create_driver(config)
-        try:
-            wait_for_manual_login(driver, config.login_url)
-            download_post_pages(driver, posts, config)
-            save_json(collect_all_posts(None, posts, config), config.posts_json)
-        except KeyboardInterrupt:
-            log.warning("Interrupted — partial results saved.")
-        finally:
-            driver.quit()
-        log.info("Done → %s", config.posts_json)
+        # Phase 5: parse the downloaded pages
+        if not list_pages(config.individual_pages_dir("posts")):
+            raise ConfigError(
+                f"No individual pages found in {config.individual_pages_dir('posts')} — "
+                "run without --no-scraping first."
+            )
+
+        posts = list(parse_posts_from_pages(config))
+
+        # Phase 6: images. Runs before the JSON is written so each attachment can record
+        # where its picture landed; needs no browser, so --no-scraping re-runs get it too.
+        if not args.no_images:
+            download_and_stamp(post_image_refs(posts, config), config, "post images")
+
+        json_path = config.json_path("posts")
+        write_json(
+            payload={"community_slug": args.community_slug, "posts": [p.to_dict() for p in posts]},
+            path=json_path,
+        )
+        log.info("JSON saved → %s (%d posts)", json_path, len(posts))
+
+        csv_path = config.csv_path("posts")
+        write_csv((p.to_csv_row() for p in posts), POST_CSV_FIELDS, csv_path)
+        log.info("CSV saved → %s (%d posts)", csv_path, len(posts))
+
+        log.info("Done → %s", config.data_dir)
