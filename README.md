@@ -478,6 +478,7 @@ which VK reports no view count for.
       "title": "Amateur Hour - Framtiden Tillhör Inte Oss",
       "author": "UYEBAR",
       "count": 13,
+      "update_time": 1492392511,
       "image_url": "https://sun1-22.vkuserphoto.ru/impg/…jpg?size=270x270&…",
       "image_path": "playlists/uyebark/images/music_playlist_-109302706_85333749.jpg",
       "tracks": [
@@ -488,6 +489,13 @@ which VK reports no view count for.
   ]
 }
 ```
+
+`update_time` is the date VK renders in the playlist header as "Плейлист · обновлён 17
+апреля 2017 4:28", as a Unix timestamp (Moscow time +3, exact to the second). It is the
+**edit** date — VK renders no creation date on a playlist page, and the page prefetches no
+playlist object, so `create_time` cannot be recovered here. The key is absent when the page
+carries no such date: an album in a personal collection renders "Альбом · Рок · 2015" in its
+place, and a page VK served wrong has no header at all.
 
 ### Comment fields (nested tree, max 2 levels)
 

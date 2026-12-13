@@ -84,6 +84,28 @@ def parse_vk_date(raw: str) -> int | None:
     return None
 
 
+def parse_vk_datetime(raw: str | None) -> int | None:
+    """Convert a ``<time datetime="DD/MM/YYYY, HH:MM:SS">`` attribute to a Unix timestamp.
+
+    The ``datetime`` attribute on a rendered VK date is machine-readable and day-first, so it
+    needs no month-name table and no "today"/"yesterday" guessing — unlike the *text* of the
+    same element. The playlist header's "обновлён 17 апреля 2017 4:28" carries both, and this
+    is the half that is unambiguous.
+
+    The string is Moscow time like every other VK date, verified against the API's
+    ``update_time`` on 714 playlists: the rendered value is that timestamp + 3 h, to the
+    second.
+    """
+    if not raw:
+        return None
+    try:
+        parsed = datetime.strptime(raw.strip(), "%d/%m/%Y, %H:%M:%S")
+    except ValueError:
+        return None
+
+    return int(parsed.replace(tzinfo=MOSCOW_TZ).timestamp())
+
+
 def format_vk_date(timestamp: int | None) -> str:
     """Render a unix timestamp the way VK labels a post: "25 ноя 2016"."""
     if timestamp is None:

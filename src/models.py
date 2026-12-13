@@ -170,6 +170,7 @@ class Playlist:
     author: str | None = None
     description: str | None = None
     count: int | None = None
+    update_time: int | None = None  # unix; VK labels it "обновлён" in the page header
     image_url: str | None = None  # cover art, DOM-only (the page prefetches no playlist)
     image_path: str | None = None  # where it was saved, relative to the pages dir
     tracks: list[Track] = field(default_factory=list)

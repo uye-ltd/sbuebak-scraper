@@ -89,6 +89,12 @@ class TestRealMarkup:
         assert record.image_url.startswith("https://")
         assert record.url == "https://vk.com/music/playlist/-109302706_67754248"
 
+    def test_reads_the_updated_date_from_the_time_attribute(self, playlist_page):
+        # "обновлён 17 апреля 2017 4:28" — seconds come from <time datetime>, not the label
+        record = parse_playlist_page(playlist_page, "-109302706_67754248")
+
+        assert record.update_time == 1492392511
+
     def test_reads_a_listing_cell(self, playlists_listing):
         [listed] = parse_playlists_page(playlists_listing)
 
@@ -96,6 +102,36 @@ class TestRealMarkup:
         assert listed.title == "Sign Libra - Sea To Sea"
         assert listed.author == "UYEBAR"
         assert listed.image_url.startswith("https://")
+
+
+class TestPlaylistUpdateTime:
+    """The header's "обновлён" date — the only date a playlist page renders.
+
+    VK never renders a creation date here, and the page prefetches no playlist object, so
+    there is nothing else to read. A page VK served wrong (or an older layout) must yield
+    ``None`` rather than a guess: an absent date is honest, a wrong one is not.
+    """
+
+    def test_reads_the_machine_readable_attribute(self):
+        html = (
+            '<span data-testid="MusicPlaylist_UpdatableDateSubtitle">Плейлист · обновлён'
+            '<time datetime="11/09/2019, 17:47:12"> 11 сентября 2019 17:47 </time></span>'
+        )
+
+        assert parse_playlist_page(html, "-109302706_1").update_time == 1568213232
+
+    @pytest.mark.parametrize(
+        "html",
+        [
+            page_with("MusicPlaylistPage_Title"),
+            '<span data-testid="MusicPlaylist_UpdatableDateSubtitle">Плейлист · обновлён</span>',
+            '<span data-testid="MusicPlaylist_UpdatableDateSubtitle">обновлён'
+            '<time datetime="вчера"> вчера </time></span>',
+        ],
+        ids=["no subtitle", "no time element", "unparseable attribute"],
+    )
+    def test_a_page_without_a_usable_date_is_none(self, html):
+        assert parse_playlist_page(html, "-109302706_1").update_time is None
 
 
 class TestIdExtraction:

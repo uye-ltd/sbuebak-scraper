@@ -6,6 +6,7 @@ import unicodedata
 
 from bs4 import BeautifulSoup
 
+from src.helpers.dates import parse_vk_datetime
 from src.helpers.text import get_text, image_src
 from src.helpers.vktext import normalize
 from src.models import Playlist, Track
@@ -22,6 +23,8 @@ _EMPTY_TRACKS = "musicplaylisttracks-emptyactionbutton"
 _UNAVAILABLE = "MusicPlaylistPage_Fallback_AccessDenied"
 _EXPAND_BUTTON = "audiolistitems-expandbutton"
 _TRACK_ROW = "MusicTrackRow"
+# "Плейлист · обновлён <time>" in the header — the only date VK renders on a playlist page
+_UPDATED_SUBTITLE = "MusicPlaylist_UpdatableDateSubtitle"
 
 
 def playlist_url(playlist_id: str) -> str:
@@ -271,10 +274,17 @@ def parse_playlist_page(html: str, playlist_key: str) -> Playlist:
     prefetches nothing but ``account.getLeftAds``), and VK draws it as a
     ``background-image`` on a div inside ``MusicPlaylistPage_Cover`` — at 270x270, with a
     per-size ``sign``, so that is the largest form obtainable from this page.
+
+    The header's date is *edit* time, never creation time: VK renders "Плейлист · обновлён
+    <time>" and nothing else, and the ``create_time`` the API knows is not in the payload
+    this page ships. It is read from the ``<time datetime>`` attribute, which is exact to the
+    second and machine-readable, unlike the "4:28" label beside it.
     """
     soup = BeautifulSoup(html, "lxml")
     title_el = soup.find(attrs={"data-testid": "MusicPlaylistPage_Title"})
     cover_el = soup.find(attrs={"data-testid": "MusicPlaylistPage_Cover"})
+    subtitle = soup.find(attrs={"data-testid": _UPDATED_SUBTITLE})
+    time_el = subtitle.find("time") if subtitle else None
     tracks = parse_playlist_tracks(html)
 
     return Playlist(
@@ -282,6 +292,7 @@ def parse_playlist_page(html: str, playlist_key: str) -> Playlist:
         url=playlist_url(playlist_key),
         title=normalize(get_text(title_el)) or None,
         count=len(tracks),
+        update_time=parse_vk_datetime(time_el.get("datetime")) if time_el else None,
         image_url=image_src(cover_el),
         tracks=tracks,
     )

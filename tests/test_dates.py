@@ -8,7 +8,7 @@ parse.
 from datetime import datetime, timedelta
 
 import pytest
-from src.helpers.dates import format_vk_date, parse_vk_date
+from src.helpers.dates import format_vk_date, parse_vk_date, parse_vk_datetime
 
 
 def at(timestamp: int) -> datetime:
@@ -78,6 +78,25 @@ class TestParseVkDate:
 
     def test_an_impossible_date_is_none_not_a_crash(self):
         assert parse_vk_date("31 фев 2020 в 10:00") is None
+
+
+class TestParseVkDatetime:
+    """``<time datetime="DD/MM/YYYY, HH:MM:SS">`` — the attribute, not the Russian text."""
+
+    def test_parses_a_day_first_attribute_in_moscow_time(self):
+        # the same value the API reports as update_time for that playlist
+        assert parse_vk_datetime("17/04/2017, 04:28:31") == 1492392511
+
+    def test_three_hours_ahead_of_utc(self):
+        # 03:00 Moscow is 00:00 UTC — the epoch of New Year 2020
+        assert parse_vk_datetime("01/01/2020, 03:00:00") == 1577836800
+
+    @pytest.mark.parametrize("raw", ["", None, "вчера", "17.04.2017 04:28", "17/04/2017"])
+    def test_unparseable_input_is_none(self, raw):
+        assert parse_vk_datetime(raw) is None
+
+    def test_an_impossible_date_is_none_not_a_crash(self):
+        assert parse_vk_datetime("31/02/2020, 10:00:00") is None
 
 
 class TestFormatVkDate:

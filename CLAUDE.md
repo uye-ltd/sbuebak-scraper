@@ -251,6 +251,23 @@ is the one to trust for a community.
 from the listing snapshots, writes `data/{slug}/playlists.json`. Pass the listing dict in
 to avoid re-extracting it (the CLI does).
 
+`update_time` comes from `MusicPlaylist_UpdatableDateSubtitle`, whose
+`` <time datetime="17/04/2017, 04:28:31"> `` is parsed by attribute, never from the
+"4:28" label beside it. Two things are worth knowing before "improving" it:
+
+- **It is edit time; VK renders no creation time on a playlist page.** `create_time` exists
+  only on the API playlist object, and this page prefetches nothing but
+  `account.getLeftAds` (trap 3). `wall.getById` payloads do carry both `create_time` and
+  `update_time`, but only for playlists attached to a post — 714 of the 2022 listed here.
+- **The rendered value is Moscow time.** Cross-checked against the API's `update_time` on
+  those 714: the DOM is that timestamp + 3 h, to the second, so `parse_vk_datetime` needs no
+  tolerance and the stored value matches the API exactly.
+
+Album-style pages (a personal collection's albums, `MusicAlbumPlaylist_Subtitle`
+"Альбом · Рок · 2015") have no `<time>` at all and no date to give — 22 of the 2022 records
+are those, plus one page that is not a playlist page. They are left without the key rather
+than given the album year, which is a release year, not a date.
+
 `extract_playlists_from_scrolls` reads snapshots **newest-first and stops as soon as one
 adds nothing**: this page appends to the DOM rather than virtualizing it, so the final
 snapshot alone normally carries the whole listing. Measured on uyebark: 2 snapshots read
@@ -787,6 +804,7 @@ Track
 Playlist                             # from the community playlists page
 ├── id ("{owner_id}_{playlist_id}"), url, title, author
 ├── image_url, image_path           # cover art (DOM-only, 270x270)
+├── update_time                     # unix; "обновлён", the only date a playlist page shows
 └── description, count, tracks: list[Track]
 
 Subscriber                           # straight from a groups.getMembers item
